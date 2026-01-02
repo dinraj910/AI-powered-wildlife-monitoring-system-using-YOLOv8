@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row align-items-center mb-5">
+  <div class="col-lg-7">
+    <h1 class="display-5 fw-bold mb-3">Wildlife Conflict Monitoring in Kerala</h1>
+    <p class="lead text-muted mb-4">
+      Kerala faces increasing human–wildlife conflict due to habitat fragmentation, crop expansion near forests, and rising animal populations. Our AI-powered system provides a research-grade tool for analyzing animal presence using camera-trap imagery, supporting conservation and ecological research.
+    </p>
+    <ul class="list-group list-group-flush mb-4">
+      <li class="list-group-item">• Detects conflict-prone wildlife species</li>
+      <li class="list-group-item">• Counts animals per image</li>
+      <li class="list-group-item">• Summarizes activity intensity</li>
+      <li class="list-group-item">• Supports conservation research and monitoring</li>
+    </ul>
+    <a href="/analyze" class="btn btn-success btn-lg px-4">Analyze Camera-Trap Image</a>
+  </div>
+  <div class="col-lg-5 text-center">
+    <img src="https://www.techdee.com/wp-content/uploads/2024/10/Untitled-design-10.png" alt="Wildlife AI" class="img-fluid mb-3" style="max-height:180px;">
+  </div>
+</div>
+<div class="row">
+  <div class="col-md-12">
+    <h5 class="fw-bold">Why Monitor Wildlife Conflicts?</h5>
+    <p class="text-muted">
+      Human–wildlife conflict threatens both biodiversity and local livelihoods. By leveraging AI and camera-trap data, researchers and conservationists can better understand animal movement, identify hotspots, and inform sustainable management strategies.
+    </p>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row">
+  <div class="col-lg-7">
+    <h2 class="fw-bold mb-3">Analysis Result</h2>
+    <img src="/{{ image_path }}" class="img-fluid border mb-4" alt="Analyzed Wildlife Image">
+  </div>
+  <div class="col-lg-5">
+    <h5 class="fw-bold">Detection Summary</h5>
+    <table class="table table-sm mb-3">
+      <thead>
+        <tr>
+          <th>Species</th>
+          <th>Count</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for k, v in summary.counts.items() %}
+        <tr>
+          <td>{{ k }}</td>
+          <td>{{ v }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <p><strong>Total Animals:</strong> {{ summary.total }}</p>
+    <p><strong>Activity Level:</strong> {{ summary.activity }}</p>
+    <div class="alert alert-info mt-3">
+      <strong>Note:</strong> Activity level is derived from the total number of animals detected in a single frame, supporting ecological presence analysis. For best results, use high-quality images and consult experts for interpretation.
+    </div>
+  </div>
+</div>
+{% endblock %}

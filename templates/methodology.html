@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row">
+  <div class="col-lg-8 mx-auto">
+    <h2 class="fw-bold mb-3">Methodology</h2>
+    <p class="mb-4">
+      Our system utilizes a state-of-the-art YOLOv8 object detection model, trained on diverse camera-trap datasets featuring conflict-prone wildlife species relevant to Kerala. The methodology ensures robust detection and reliable animal counting for ecological research.
+    </p>
+    <ul class="list-group list-group-flush mb-4">
+      <li class="list-group-item">• <strong>Data Preparation:</strong> Addressed dataset imbalance and ensured representative samples for key species.</li>
+      <li class="list-group-item">• <strong>Species Selection:</strong> Focused on animals most relevant to human–wildlife conflict in Kerala.</li>
+      <li class="list-group-item">• <strong>Model Training:</strong> Used advanced augmentation and validation techniques for accuracy.</li>
+      <li class="list-group-item">• <strong>Inference:</strong> System detects and counts animals, providing actionable insights for researchers.</li>
+    </ul>
+    <p class="text-muted">
+      Note: The system is designed for detection and counting, not for behavioral prediction or automated decision-making.
+    </p>
+  </div>
+</div>
+{% endblock %}

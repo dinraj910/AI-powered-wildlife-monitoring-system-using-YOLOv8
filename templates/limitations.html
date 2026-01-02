@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row">
+  <div class="col-lg-8 mx-auto">
+    <h2 class="fw-bold mb-3">Limitations & Ethics</h2>
+    <ul class="list-group list-group-flush mb-4">
+      <li class="list-group-item">• <strong>Image Quality:</strong> Detection accuracy depends on image clarity and proper camera placement.</li>
+      <li class="list-group-item">• <strong>Species Coverage:</strong> Rare or cryptic species may be under-detected due to limited training data.</li>
+      <li class="list-group-item">• <strong>Human Detection:</strong> The system does not detect humans or enforce any actions.</li>
+      <li class="list-group-item">• <strong>Intended Use:</strong> Outputs are for research and analysis only, not for direct intervention or policy decisions.</li>
+      <li class="list-group-item">• <strong>Ethical Use:</strong> Data privacy and responsible use are essential. The system is designed to support conservation, not surveillance.</li>
+    </ul>
+    <p class="text-muted">
+      Please use results responsibly and consult local experts for interpretation and action.
+    </p>
+  </div>
+</div>
+{% endblock %}
